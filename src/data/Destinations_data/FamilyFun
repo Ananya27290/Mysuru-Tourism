@@ -1,0 +1,81 @@
+const familyAndFun = [
+  {
+    id: "lokaranjan-aqua-world",
+    name: "Lokaranjan Aqua World Underwater Zoo",
+    category: "Family & Fun",
+    location: "Lokaranjan Mahal Road (adjacent to Mysuru Zoo), Ittige Gudu, Mysuru",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4-GG4ok8qRkwummhiqSP0nAtu8RjlQEqqGIBUj-6fVA&s=10",
+    shortDescription: "India’s largest walk-through underwater tunnel aquarium right beside Mysuru Zoo, surrounded by sharks, stingrays, and colorful marine life.",
+    overview: "Lokaranjan Aqua World Underwater Zoo (also known as Underwater Zone) is an immersive indoor marine attraction situated on Lokaranjan Mahal Road right beside Mysuru Zoo. Featuring India’s longest walk-through glass underwater tunnel, it lets families and children stroll beneath thousands of exotic freshwater and marine creatures.",
+    history: "Opened in the early 2020s inside the Lokaranjan entertainment complex near Mysuru Zoo, the aquarium was created to bring an oceanarium-style walk-through experience to Mysuru’s central zoo-and-palace tourism circuit. In 2026, the complex expanded further with the neighboring Mysore Water Park, offering combined family passes.",
+    architecture: "Entered through a giant sculpted anglerfish-mouth facade, the indoor facility guides visitors through themed aquatic galleries before leading into a curved, 180-degree transparent acrylic underwater tunnel. Overhead and surrounding water tanks are illuminated with deep-blue marine lighting, complemented by an interactive koi-feeding shipwreck pond.",
+    highlights: [
+      "Walk-Through Underwater Tunnel: Stroll through a curved glass tunnel as sharks, stingrays, giant arapaimas, eels, and schools of vibrant tropical fish glide directly overhead.",
+      "Interactive Koi Feeding & Touch Zones: Children can feed colorful koi carp in a shipwreck-themed pond for a nominal add-on ticket.",
+      "Steps from Mysuru Zoo & Snow Palace: Located right next to Mysuru Zoo and Snow Palace, making it effortless to combine in a single family outing.",
+      "Multi-Park Combo Passes: Visitors can bundle aquarium entry with Snow Palace, Mirror Maze, or the adjacent Mysore Water Park."
+    ],
+    visitorNote: "Height-based ticketing applies (children under 95 cm enter free); weekday mornings are much quieter than weekend afternoons.",
+    visitorInfo: {
+      Location: "853-N-15, Zoo Garden Road / Lokaranjan Mahal Road, Indira Nagar, Ittige Gudu (adjacent to Mysuru Zoo), Mysuru, Karnataka 570010.",
+      openingHours: "Mon–Fri: 9:00 AM – 7:00 PM | Sat–Sun & Holidays: 9:00 AM – 8:00 PM (occasionally extended to 8:30 PM on peak days).",
+      entryFee: "Adults (above 140 cm): ₹299 | Children (95–140 cm): ₹249 | Kids below 95 cm: Free (Fish feeding: ₹49; Combo passes with Snow Palace/Water Park: ₹749–₹1,149).",
+      weeklyHoliday: "None (open all 7 days of the week).",
+      visitDuration: "45 minutes to 1 hour.",
+      TransportationFacilities: "• Located in central Mysuru right beside Mysuru Zoo (approx. 1.5 km from Mysuru Palace and 4 km from Mysuru Junction Railway Station); easily reachable by auto-rickshaw, local city bus, or cab. Facilities include paid parking, wheelchair-accessible entrance and seating, restrooms, and an on-site café."
+    }
+  },
+  {
+    id: "grs-updown-museum",
+    name: "GRS UpDown (Upside-Down Illusion Museum)",
+    category: "Family & Fun",
+    location: "Off KRS Road (beside GRS Fantasy Park), Metagalli, Mysuru",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShMD2uFGWtY2BTuMAY0de-CN5nzQsWyJkpOPJ8xJP_GA&s=10",
+    shortDescription: "Mysuru’s first upside-down optical-illusion museum featuring 40+ gravity-defying rooms and quirky photo installations for families and kids.",
+    overview: "GRS UpDown is an interactive, air-conditioned optical-illusion and photography museum situated right beside GRS Fantasy Park on KRS Road in Metagalli. Designed to turn gravity and perspective on their head, it features over 40 themed upside-down rooms and playful sets ideal for families, teens, and groups.",
+    history: "Launched in 2020 by the GRS Group as a dry, weather-proof companion attraction to GRS Fantasy Park and GRS Snow Park, it quickly became one of Mysuru’s highest-rated indoor family entertainment spots.",
+    architecture: "Housed inside a fully air-conditioned indoor gallery, the museum constructs full-scale furnished rooms—including kitchens, bedrooms, living rooms, and retro lounges—completely inverted on the ceiling. Carefully angled lighting and perspective props allow visitors to pose as though they are walking on ceilings or floating mid-air.",
+    highlights: [
+      "40+ Gravity-Defying Photo Rooms: Pose inside inverted kitchens, upside-down bedrooms, neon infinity tunnels, and optical-illusion sets.",
+      "Complimentary Staff Photography Assistance: In-house photography staff help frame and click creative angles on visitors’ own phones free of charge.",
+      "Fully Air-Conditioned All-Weather Venue: Offers a cool, comfortable indoor break during warm afternoons or rainy days.",
+      "Easy Combo with GRS Fantasy Park & Snow Park: Located right at the GRS entrance plaza, making it easy to pair with water slides or snow play."
+    ],
+    visitorNote: "Wet swimwear from GRS Fantasy Park is not permitted inside GRS UpDown—visit UpDown before entering the water park or after changing into dry clothes.",
+    visitorInfo: {
+      Location: "Off KRS Road (beside GRS Fantasy Park entrance), Metagalli, Mysuru, Karnataka 570016 (approx. 7.5 km from Mysuru Junction Railway Station).",
+      openingHours: "Mon–Sat: 10:30 AM – 7:00 PM | Sundays & National Holidays: 10:30 AM – 8:00 PM.",
+      entryFee: "Adults (above 4.5 ft): ₹447 | Children (3–4.5 ft): ₹347 | Senior Citizens (60+ yrs): ₹229 | Children below 3 ft: Free (combo packages available with GRS Snow Park & Fantasy Park).",
+      weeklyHoliday: "None (open all 7 days of the week, including national holidays).",
+      visitDuration: "45 minutes to 1 hour.",
+      TransportationFacilities: "• Accessible via KSRTC City Bus Route 303, auto-rickshaw, or cab from central Mysuru. Facilities include dedicated parking at the GRS complex, full air-conditioning, restrooms, and nearby food courts."
+    }
+  },
+  {
+    id: "dasara-exhibition-grounds",
+    name: "Mysuru Dasara Exhibition Grounds (Doddakere Maidan)",
+    category: "Family & Fun",
+    location: "Doddakere Maidan (opposite Mysuru Palace South Gate), Ittige Gudu, Mysuru",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr4hg9-VCWx3tFVqPZF9K_0phvxnasr5pf3FS71tPVAw&s=10",
+    shortDescription: "Mysuru’s iconic seasonal carnival and trade fairground opposite Mysuru Palace, featuring giant Ferris wheels, musical fountains, food courts, and 300+ stalls.",
+    overview: "Mysuru Dasara Exhibition Grounds (situated at Doddakere Maidan directly opposite Mysuru Palace) is the city’s grandest seasonal carnival, shopping fair, and family entertainment venue. Organized annually by the Karnataka Exhibition Authority (KEA), it runs for nearly three months from October through early January, drawing families every evening.",
+    history: "Started in 1880 by Maharaja Chamarajendra Wadiyar X to showcase Mysore’s arts, agriculture, and industrial progress during the royal Dasara festivities, the exhibition has grown into a cherished 145-year-old tradition. Today, its permanent pavilion grounds host state government exhibits, defense and ISRO models, and bustling amusement zones.",
+    architecture: "Spread across the expansive Doddakere Maidan fairgrounds facing Mysuru Palace, the venue features illuminated gateway arches, permanent themed pavilions, a central pond with a musical fountain and laser show, and an open-air amusement park zone with Ferris wheels and carnival rides.",
+    highlights: [
+      "Giant Ferris Wheels & Family Carnival Rides: Features classic fairground rides, bumper cars, roller coasters, haunted houses, and kids’ play zones.",
+      "Musical Fountain, Laser Show & Boating: Evening visitors can enjoy synchronized fountain shows, light displays, and paddle boating on the central pond.",
+      "300+ Shopping, Handicraft & Food Stalls: Browse Karnataka handlooms, Channapatna wooden toys, Mysore sandalwood products, and diverse street food courts.",
+      "ISRO, Defense & State Heritage Pavilions: Explore educational scale models of rockets, military equipment, and cultural displays from across Karnataka."
+    ],
+    visitorNote: "This is a seasonal exhibition operating annually from Vijayadashami (October) through early January—confirm active dates before planning a visit between February and September.",
+    visitorInfo: {
+      Location: "Dasara Exhibition Grounds, Doddakere Maidan (directly opposite Mysuru Palace South Gate), Ittige Gudu, Mysuru, Karnataka 570010.",
+      openingHours: "Seasonal (Oct – early Jan): 11:00 AM – 10:00 PM daily (weekdays often open 3:00 PM – 10:00 PM; evenings after 6:00 PM are liveliest).",
+      entryFee: "Gate Entry: ₹30 – ₹35 for Adults | ₹20 for Children (amusement rides, boating, and games inside are charged separately).",
+      weeklyHoliday: "None during the active exhibition season (closed off-season from mid-January to September).",
+      visitDuration: "2 to 3 hours.",
+      TransportationFacilities: "• Located in central Mysuru right across the road from Mysuru Palace and steps from Mysuru Zoo (approx. 3 km from Mysuru Junction Railway Station); easily reachable on foot, by auto-rickshaw, or city bus. Facilities include designated event parking hubs, public restrooms, food courts, and ATMs."
+    }
+  }  
+];
+export default familyAndFun;

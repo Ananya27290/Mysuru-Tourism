@@ -1,0 +1,414 @@
+
+.about-page {
+  background: #faf8f3;
+  color: #30221f;
+}
+.about-hero {
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  padding: 60px max(7%, calc((100% - 1180px) / 2)) 95px;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(22, 14, 11, 0.88) 0%,
+      rgba(22, 14, 11, 0.58) 55%,
+      rgba(22, 14, 11, 0.2) 100%
+    ),
+    url("/images/downloads.jpg") right center / cover no-repeat;
+  color: #fffaf1;
+}
+
+
+
+.about-hero-content {
+  max-width: 650px;
+  color: white;
+}
+
+.about-hero-content span,
+.about-ending span {
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.about-hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 5vw, 62px);
+  font-weight: 500;
+  line-height: 1.15;
+  margin: 22px 0;
+}
+
+.about-hero p {
+  color: #eee5dc;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 470px;
+}
+
+.about-introduction {
+  max-width: 1150px;
+  margin: auto;
+  padding: 95px 25px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+}
+
+.about-intro-image {
+  height: 440px;
+  overflow: hidden;
+}
+
+.about-intro-image img,
+.about-dasara-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-intro-content {
+  padding: 15px 0;
+}
+
+.about-eyebrow {
+  color: #98733e;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.about-intro-content h2,
+.about-dasara-content h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 500;
+  line-height: 1.25;
+  margin: 20px 0;
+}
+
+.about-intro-content p,
+.about-dasara-content p {
+  color: #716760;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 17px;
+}
+
+.about-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #842d32;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+.about-text-link:hover {
+  color: #b18b50;
+}
+
+.about-highlights {
+  background: #f0ece3;
+  padding: 85px 25px;
+}
+
+.about-section-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.about-section-heading h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 500;
+  margin-top: 16px;
+}
+
+.about-highlights-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.about-highlight-card {
+  background: #faf8f3;
+  padding: 32px;
+  min-height: 260px;
+}
+
+.about-card-number {
+  display: block;
+  color: #b9a98e;
+  font-family: Georgia, serif;
+  font-size: 26px;
+  margin-bottom: 25px;
+}
+
+.about-highlight-card svg {
+  color: #8b292d;
+}
+
+.about-highlight-card h3 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: 500;
+  margin: 17px 0 12px;
+}
+
+.about-highlight-card p {
+  color: #716760;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.about-dasara {
+  max-width: 1150px;
+  margin: auto;
+  padding: 95px 25px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.about-dasara-image {
+  height: 370px;
+  overflow: hidden;
+}
+
+.about-dasara-content {
+  padding: 15px 0;
+}
+
+.about-location {
+  text-align: center;
+  padding: 70px 20px;
+  background: #eee8dc;
+}
+
+.about-location svg {
+  color: #8b292d;
+  margin-bottom: 12px;
+}
+
+.about-location span {
+  display: block;
+  color: #98733e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-location h2 {
+  max-width: 650px;
+  margin: 20px auto 12px;
+  font-family: Georgia, serif;
+  font-size: clamp(27px, 4vw, 39px);
+  font-weight: 500;
+}
+
+.about-location p {
+  color: #716760;
+  line-height: 1.8;
+}
+
+.about-ending {
+  text-align: center;
+  padding: 75px 20px;
+  background: #51272a;
+  color: white;
+}
+
+.about-ending span {
+  color: #d7bc91;
+}
+
+.about-ending h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 500;
+  margin: 20px 0 30px;
+}
+
+.about-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 22px;
+  background: #d4b77e;
+  color: #35211e;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.about-button:hover {
+  background: #e5c995;
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    min-height: 370px;
+    padding: 55px 7%;
+  }
+
+  .about-introduction,
+  .about-dasara {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 65px 22px;
+  }
+
+  .about-intro-image {
+    height: 300px;
+  }
+
+  .about-dasara-image {
+    height: 280px;
+  }
+
+  .about-highlights-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-highlight-card {
+    min-height: auto;
+  }
+}
+.about-stats-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  max-width: 1100px;
+  margin: -2rem auto 3rem;
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  position: relative;
+  z-index: 2;
+}
+
+.about-stat-item {
+  text-align: center;
+  padding: 0.5rem;
+}
+
+.about-stat-item strong {
+  display: block;
+  font-size: 1.4rem;
+  color: #7a1c1c;
+}
+
+.about-stat-item span {
+  font-size: 0.85rem;
+  color: #5c5146;
+}
+
+.about-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 1rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #7a1c1c;
+  text-decoration: none;
+}
+
+.about-timeline-section {
+  max-width: 960px;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+  text-align: center;
+}
+
+.about-era-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 1.75rem 0;
+}
+
+.era-tab-btn {
+  padding: 0.55rem 1.2rem;
+  border-radius: 999px;
+  border: 1px solid #d6c7b2;
+  background: #fff;
+  font-weight: 600;
+  color: #4a4036;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.era-tab-btn.active,
+.era-tab-btn:hover {
+  background: #7a1c1c;
+  color: #fff;
+  border-color: #7a1c1c;
+}
+
+.about-era-display {
+  background: #faf6ef;
+  border: 1px solid #e6d7bf;
+  border-radius: 16px;
+  padding: 2rem;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.era-badge {
+  display: inline-block;
+  background: #7a1c1c;
+  color: #f5d076;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.about-dasara-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.about-essentials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  max-width: 1050px;
+  margin: 2rem auto 0;
+  text-align: left;
+}
+
+.about-essential-card {
+  background: #fff;
+  padding: 1.35rem;
+  border-radius: 12px;
+  border: 1px solid #e8dcc8;
+}
+
+.about-essential-card svg {
+  color: #7a1c1c;
+  margin-bottom: 0.5rem;
+}
+
+.about-essential-card h4 {
+  margin: 0.25rem 0 0.4rem;
+}
+
+.about-essential-card p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
